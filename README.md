@@ -85,7 +85,3 @@
 ![Yarn](https://img.shields.io/badge/Yarn-2C8EBB?logo=yarn&logoColor=fff)
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=000)
 ![Zsh](https://img.shields.io/badge/Zsh-F15A24?logo=zsh&logoColor=fff)
-
-### GitHub Stats
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=laurentcodes&layout=compact&theme=tokyonight)
